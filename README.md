@@ -2,7 +2,7 @@
 
 **A design specification for an architecture-governance framework for Unity applications.**
 
-> **Status:** Design stage. This repository currently contains the architecture documents only — there is no runtime implementation yet.
+> **Status:** Experiment. This is a written architecture exploration kept for reference; it is not planned for implementation.
 
 ---
 
@@ -75,4 +75,4 @@ public sealed class AppTopology : TopologyDefinition
 
 ## Scope and status
 
-This is a **design-stage specification**: a written architecture intended to guide a future implementation. The documents deliberately capture trade-offs and unresolved questions (see *Future Work*) rather than presenting the framework as finished software.
+This is an **experiment**: a written architecture exploration that will not be implemented in the foreseeable future. ECS is simply simpler and better suited for this problem. The documents are kept as a record of the trade-offs and unresolved questions (see *Future Work*) rather than as a plan for finished software.
